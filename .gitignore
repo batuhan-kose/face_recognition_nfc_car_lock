@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+env/
+env310/
+logs/*.csv
+state.json
+image_compare/test/
+image_compare/trainer.yml
+image_compare/labels.txt
+image_compare/result.json
+.env
